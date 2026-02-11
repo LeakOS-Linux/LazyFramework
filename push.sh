@@ -1,5 +1,5 @@
 #!/bin/sh
-git remote set-url origin https://github.com/LynxSaiko/LazyFramework.git
+git remote set-url origin https://github.com/LeakOS-Linux/LazyFramework.git
 
 git init
 git add .
